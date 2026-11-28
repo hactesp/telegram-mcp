@@ -1,0 +1,8 @@
+state.json
+node_modules
+daemon.log
+src/.env
+
+daemon.pid
+inbox/
+.DS_Store
